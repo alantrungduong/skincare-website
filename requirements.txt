@@ -1,0 +1,8 @@
+# Rosie Skin is a static HTML/CSS/JavaScript website.
+# No Python packages are required.
+#
+# Optional local run command:
+#   python -m http.server 8000
+#
+# Then open:
+#   http://localhost:8000

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 520">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#ffe4ef"/><stop offset="1" stop-color="#f58bb4"/></linearGradient></defs>
+  <rect width="1400" height="520" fill="url(#g)"/>
+  <circle cx="1030" cy="250" r="170" fill="#fff" opacity=".55"/>
+  <rect x="900" y="140" width="110" height="240" rx="34" fill="#fff"/>
+  <rect x="1040" y="100" width="150" height="290" rx="28" fill="#ffeef5"/>
+  <rect x="1080" y="150" width="70" height="120" rx="35" fill="#f58bb4"/>
+  <text x="90" y="210" font-family="Segoe UI, Arial" font-size="64" font-weight="800" fill="#333">Glow pastel mỗi ngày</text>
+  <text x="95" y="285" font-family="Segoe UI, Arial" font-size="30" fill="#6f6f7a">Làm sạch, dưỡng ẩm, phục hồi với ưu đãi dịu dàng</text>
+</svg>

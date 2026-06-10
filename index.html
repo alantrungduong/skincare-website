@@ -1,0 +1,158 @@
+﻿<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rosie Skin - Mỹ phẩm skincare</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+        .intro-note {
+            border-left: 4px solid #f58bb4;
+            background: #fff
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="top-strip py-3">
+            <div class="container d-flex align-items-center gap-3">
+                <a class="brand-logo" href="index.html"><img src="images/logo.svg" alt="Rosie Skin logo"><span>Rosie Skin</span></a>
+                <form id="headerSearchForm" class="header-search d-none d-md-flex flex-grow-1 mx-auto">
+                    <input class="form-control" type="search" placeholder="Tìm serum, kem dưỡng, sữa rửa mặt...">
+                    <button class="btn btn-pink px-4" type="submit"><i class="bi bi-search"></i></button>
+                </form>
+                <button class="icon-btn account-trigger" type="button" title="Tài khoản"><i class="bi bi-person"></i><span class="auth-label auth-name ms-1"></span></button>
+                <a class="icon-btn" href="wishlist.html" title="Wishlist"><i class="bi bi-heart"></i><span class="badge cart-badge wishlist-count d-none">0</span></a>
+                <a class="icon-btn" href="cart.html" title="Giỏ hàng"><i class="bi bi-bag"></i><span class="badge cart-badge cart-count d-none">0</span></a>
+                <button class="navbar-toggler d-lg-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"><i class="bi bi-list fs-2"></i></button>
+            </div>
+        </div>
+        <nav class="navbar navbar-expand-lg main-nav p-0">
+            <div class="container">
+                <div class="collapse navbar-collapse" id="mainMenu">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Trang chủ</a></li>
+                        <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="products.html" data-bs-toggle="dropdown">Sản phẩm</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="products.html?category=Sữa rửa mặt">Sữa rửa mặt</a></li>
+                                <li><a class="dropdown-item" href="products.html?category=Nước tẩy trang">Nước tẩy trang</a></li>
+                                <li><a class="dropdown-item" href="products.html?category=Dầu tẩy trang">Dầu tẩy trang</a></li>
+                                <li><a class="dropdown-item" href="products.html?category=Toner">Toner</a></li>
+                                <li><a class="dropdown-item" href="products.html?category=Serum">Serum</a></li>
+                                <li><a class="dropdown-item" href="products.html?category=Kem dưỡng">Kem dưỡng</a></li>
+                                <li><a class="dropdown-item" href="products.html?category=Kem chống nắng">Kem chống nắng</a></li>
+                                <li><a class="dropdown-item" href="products.html?category=Mặt nạ">Mặt nạ</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="routine-builder.html">Routine Skincare</a></li>
+                        <li class="nav-item"><a class="nav-link" href="skin-quiz.html">Tư vấn da</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog.html">Kiến thức làm đẹp</a></li>
+                        <li class="nav-item"><a class="nav-link" href="products.html">Khuyến mãi</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Liên hệ</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="homeCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel">
+            <div class="carousel-indicators"><button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="0" class="active"></button><button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="1"></button><button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="2"></button></div>
+            <div class="carousel-inner">
+                <article class="carousel-item active"><img src="images/banner1.svg" class="d-block w-100" alt="Skincare pastel">
+                    <div class="carousel-caption">
+                        <h1>Skincare dịu dàng cho da sáng khỏe</h1>
+                        <p>Chọn routine làm sạch, cấp ẩm và phục hồi phù hợp với bạn.</p><a href="products.html" class="btn btn-pink">Mua ngay</a></div>
+                </article>
+                <article class="carousel-item"><img src="images/banner2.svg" class="d-block w-100" alt="Serum và kem dưỡng">
+                    <div class="carousel-caption">
+                        <h2>Combo dưỡng ẩm mềm mịn</h2>
+                        <p>Kết cấu nhẹ, phù hợp khí hậu nóng ẩm.</p>
+                    </div>
+                </article>
+                <article class="carousel-item"><img src="images/banner3.svg" class="d-block w-100" alt="Ưu đãi skincare">
+                    <div class="carousel-caption">
+                        <h2>Ưu đãi cuối tuần</h2>
+                        <p>Thêm vào giỏ và lưu sản phẩm yêu thích trong tích tắc.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="container py-5">
+            <div class="d-flex flex-column flex-md-row justify-content-between gap-3 mb-4">
+                <div>
+                    <p class="text-danger fw-bold mb-1">Rosie Skin picks</p>
+                    <h2 class="section-title mb-0">Sản phẩm nổi bật</h2>
+                </div>
+                <input id="productSearch" class="form-control" style="max-width:360px" placeholder="Lọc sản phẩm theo tên...">
+            </div>
+            <div id="productGrid" data-limit="8" class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4"></div>
+        </section>
+
+        <section class="feature-band py-5">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <article class="col-lg-7">
+                        <div class="intro-note p-4 rounded-3">
+                            <h2 class="section-title">Mềm mại như Rosie Skin, hiện đại theo cách riêng</h2>
+                            <p class="mb-0 text-muted">Rosie Skin tuyển chọn sản phẩm làm sạch, dưỡng ẩm và treatment cơ bản cho người mới bắt đầu skincare. Giao diện pastel, thao tác rõ ràng, giỏ hàng và đơn hàng được lưu trực tiếp trên trình duyệt bằng LocalStorage.</p>
+                        </div>
+                    </article>
+                    <aside class="col-lg-5">
+                        <div class="row g-3">
+                            <div class="col-6">
+                                <div class="bg-white p-3 rounded-3 h-100"><i class="bi bi-flower1 text-danger fs-3"></i>
+                                    <h3 class="h6 mt-2">Dịu nhẹ</h3>
+                                    <p class="small text-muted mb-0">Ưu tiên sản phẩm dễ dùng.</p>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="bg-white p-3 rounded-3 h-100"><i class="bi bi-truck text-danger fs-3"></i>
+                                    <h3 class="h6 mt-2">Nhanh gọn</h3>
+                                    <p class="small text-muted mb-0">Đặt hàng chỉ vài bước.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer py-5">
+        <div class="container row g-4 mx-auto">
+            <section class="col-md-4">
+                <h2 class="h5">Rosie Skin</h2>
+                <p class="mb-1">Hotline: 1234 567 890</p>
+                <p>Email: hello@rosieskin.vn</p>
+            </section>
+            <nav class="col-md-4">
+                <h2 class="h5">Menu nhanh</h2><a class="d-block" href="products.html">Sản phẩm</a><a class="d-block" href="about.html">Giới thiệu</a><a class="d-block" href="admin/dashboard.html">Admin</a></nav>
+            <section class="col-md-4">
+                <h2 class="h5">Theo dõi</h2><i class="bi bi-facebook fs-4 me-2"></i><i class="bi bi-instagram fs-4 me-2"></i><i class="bi bi-tiktok fs-4"></i></section>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/auth.js?v=14"></script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+

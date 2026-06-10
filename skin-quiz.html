@@ -1,0 +1,74 @@
+﻿<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tư vấn da - Rosie Skin</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="top-strip py-3">
+      <div class="container d-flex align-items-center gap-3">
+        <a class="brand-logo" href="index.html"><img src="images/logo.svg" alt="Logo"><span>Rosie Skin</span></a>
+        <a class="ms-auto icon-btn" href="wishlist.html"><i class="bi bi-heart"></i><span class="badge cart-badge wishlist-count d-none">0</span></a>
+        <a class="icon-btn" href="cart.html"><i class="bi bi-bag"></i><span class="badge cart-badge cart-count d-none">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <section class="skin-tool-card mb-5">
+      <p class="text-danger fw-bold mb-1">Rule-based skincare quiz</p>
+      <h1 class="section-title">Tư vấn sản phẩm theo làn da</h1>
+      <form id="skinQuizForm" class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label">Da của bạn?</label>
+          <select name="skin" class="form-select">
+            <option>Da dầu</option>
+            <option>Da khô</option>
+            <option>Da hỗn hợp</option>
+            <option>Da nhạy cảm</option>
+            <option>Da thường</option>
+          </select>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Vấn đề da chính?</label>
+          <select name="concern" class="form-select">
+            <option>Mụn</option>
+            <option>Thâm mụn</option>
+            <option>Dầu thừa</option>
+            <option>Da thiếu ẩm</option>
+            <option>Lão hóa</option>
+            <option>Da nhạy cảm</option>
+          </select>
+        </div>
+        <div class="col-12"><button class="btn btn-pink">Nhận gợi ý</button></div>
+      </form>
+    </section>
+    <h2 class="section-title h3">Sản phẩm gợi ý</h2>
+    <div id="quizResults" class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4"></div>
+  </main>
+
+  <footer class="footer py-4 text-center">Rosie Skin © 2026</footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js?v=14"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+

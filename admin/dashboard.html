@@ -1,0 +1,124 @@
+﻿<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard - Rosie Skin</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="../css/style.css" rel="stylesheet">
+</head>
+<body class="admin-shell">
+  <div class="container-fluid">
+    <div class="row">
+      <aside class="col-lg-2 admin-sidebar p-3">
+        <a class="admin-brand mb-4" href="dashboard.html">
+          <img src="../images/logo.svg" alt="Rosie Skin">
+          <span>Rosie Admin</span>
+        </a>
+        <nav class="nav flex-column admin-nav">
+          <a class="nav-link active" href="dashboard.html"><i class="bi bi-speedometer2 me-2"></i>Dashboard</a>
+          <a class="nav-link" href="products-admin.html"><i class="bi bi-box-seam me-2"></i>Sản phẩm</a>
+          <a class="nav-link" href="orders.html"><i class="bi bi-receipt me-2"></i>Đơn hàng</a>
+          <a class="nav-link" href="users.html"><i class="bi bi-people me-2"></i>Tài khoản</a>
+          <a class="nav-link" href="brands.html"><i class="bi bi-gem me-2"></i>Thương hiệu</a>
+          <a class="nav-link" href="blogs.html"><i class="bi bi-journal-text me-2"></i>Bài viết</a>
+          <a class="nav-link" href="skin-types.html"><i class="bi bi-droplet me-2"></i>Loại da</a>
+          <a class="nav-link" href="concerns.html"><i class="bi bi-stars me-2"></i>Vấn đề da</a>
+          <a class="nav-link" href="../index.html"><i class="bi bi-house me-2"></i>Về website</a>
+        </nav>
+      </aside>
+
+      <main class="col-lg-10 p-0">
+        <header class="admin-topbar px-4 py-3">
+          <div>
+            <p class="text-danger fw-bold mb-1">Beauty commerce workspace</p>
+            <h1 class="h4 mb-0">Bảng điều khiển Rosie Skin</h1>
+          </div>
+          <div class="d-flex align-items-center gap-2 flex-wrap">
+            <span class="badge bg-pink-soft">LocalStorage Admin</span>
+            <a class="btn btn-soft btn-sm" href="../products.html"><i class="bi bi-eye me-1"></i>Xem shop</a>
+          </div>
+        </header>
+
+        <section class="admin-content p-4">
+          <section class="admin-hero mb-4">
+            <div>
+              <span class="badge bg-white text-danger mb-3">Skincare operations</span>
+              <h2>Quản lý sản phẩm, đơn hàng và nội dung chăm sóc da trong một màn hình.</h2>
+              <p class="mb-0">Theo dõi hiệu suất cửa hàng, cập nhật dữ liệu skincare và chăm sóc trải nghiệm người dùng theo loại da, vấn đề da, routine.</p>
+            </div>
+            <div class="admin-hero-icon"><i class="bi bi-flower1"></i></div>
+          </section>
+
+          <div id="dashboardStats" class="row g-4 mb-4"></div>
+
+          <div class="row g-4">
+            <section class="col-xl-8">
+              <div class="admin-panel">
+                <div class="admin-panel-head">
+                  <div>
+                    <p class="text-danger fw-bold mb-1">Orders</p>
+                    <h2 class="h5 mb-0">Đơn hàng mới nhất</h2>
+                  </div>
+                  <a class="btn btn-soft btn-sm" href="orders.html">Xem tất cả</a>
+                </div>
+                <div class="table-responsive">
+                  <table class="table admin-table align-middle mb-0">
+                    <thead>
+                      <tr><th>Mã đơn</th><th>Khách hàng</th><th>Tổng tiền</th><th>Trạng thái</th><th>Ngày đặt</th></tr>
+                    </thead>
+                    <tbody id="latestOrders"></tbody>
+                  </table>
+                </div>
+              </div>
+            </section>
+
+            <aside class="col-xl-4">
+              <div class="admin-panel mb-4">
+                <div class="admin-panel-head">
+                  <div>
+                    <p class="text-danger fw-bold mb-1">Status</p>
+                    <h2 class="h5 mb-0">Trạng thái đơn hàng</h2>
+                  </div>
+                </div>
+                <div id="orderStatusSummary" class="status-stack"></div>
+              </div>
+
+              <div class="admin-panel">
+                <div class="admin-panel-head">
+                  <div>
+                    <p class="text-danger fw-bold mb-1">Quick actions</p>
+                    <h2 class="h5 mb-0">Quản trị nhanh</h2>
+                  </div>
+                </div>
+                <div class="quick-actions">
+                  <a href="products-admin.html"><i class="bi bi-plus-circle"></i><span>Thêm sản phẩm</span></a>
+                  <a href="blogs.html"><i class="bi bi-pencil-square"></i><span>Quản lý blog</span></a>
+                  <a href="skin-types.html"><i class="bi bi-droplet-half"></i><span>Loại da</span></a>
+                  <a href="concerns.html"><i class="bi bi-magic"></i><span>Vấn đề da</span></a>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/data.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+

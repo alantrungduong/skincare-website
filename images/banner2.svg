@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 520">
+  <rect width="1400" height="520" fill="#fff8fb"/>
+  <path d="M0 380C210 290 350 500 610 390c235-99 407-315 790-205v335H0Z" fill="#ffe4ef"/>
+  <circle cx="1010" cy="225" r="135" fill="#f58bb4" opacity=".75"/>
+  <circle cx="1132" cy="305" r="86" fill="#fff"/>
+  <rect x="960" y="160" width="270" height="150" rx="75" fill="#fff" opacity=".7"/>
+  <text x="90" y="210" font-family="Segoe UI, Arial" font-size="60" font-weight="800" fill="#333">Serum và kem dưỡng</text>
+  <text x="95" y="282" font-family="Segoe UI, Arial" font-size="30" fill="#6f6f7a">Kết cấu mỏng nhẹ, da ẩm mịn cả ngày</text>
+</svg>
